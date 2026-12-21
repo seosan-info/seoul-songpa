@@ -1949,7 +1949,7 @@ const termBandOf = t => { const h = parseInt(String(t).slice(0, 2), 10); return 
 const termBandLabel = k => (TERM_BANDS.filter(b => b[0] === k)[0] || ['', ''])[1];
 const termEsc = s => String(s == null ? '' : s).replace(/[&<>"]/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;' }[m]));
 const BUS = {"city":[{"no":"303","type":"간선","dest":"상대원차고지 → 신설동역","from":"상대원차고지","to":"신설동역","via":"","head":"","first":"","last":"","times":[],"note":"동성교통"},{"no":"341","type":"간선","dest":"강동공영차고지 → 성촌마을입구","from":"강동공영차고지","to":"성촌마을입구","via":"","head":"","first":"","last":"","times":[],"note":"대원여객"},{"no":"342","type":"간선","dest":"한양아파트.압구정로데오역 → 한양아파트.압구정로데오역","from":"한양아파트.압구정로데오역","to":"한양아파트.압구정로데오역","via":"","head":"","first":"","last":"","times":[],"note":"서울승합"},{"no":"360","type":"간선","dest":"노들역 → 현대아파트.유한양행","from":"노들역","to":"현대아파트.유한양행","via":"","head":"","first":"","last":"","times":[],"note":""},{"no":"452","type":"간선","dest":"송파공영차고지 → 중앙대학교","from":"송파공영차고지","to":"중앙대학교","via":"","head":"","first":"","last":"","times":[],"note":"남성버스"},{"no":"461","type":"간선","dest":"강남중학교(중) → 은마아파트정문","from":"강남중학교(중)","to":"은마아파트정문","via":"","head":"","first":"","last":"","times":[],"note":""},{"no":"3217","type":"지선","dest":"복정역환승센터 → 건대입구역","from":"복정역환승센터","to":"건대입구역","via":"","head":"","first":"","last":"","times":[],"note":"한서교통"},{"no":"3313","type":"지선","dest":"한서교통, 대성운수 → 복정역환승주차장","from":"한서교통, 대성운수","to":"복정역환승주차장","via":"","head":"","first":"","last":"","times":[],"note":""},{"no":"3314","type":"지선","dest":"장지공영차고지 → 장지공영차고지","from":"장지공영차고지","to":"장지공영차고지","via":"","head":"","first":"","last":"","times":[],"note":"서울특별시"},{"no":"3413","type":"지선","dest":"강동공영차고지 → 삼성서울병원정문건너편","from":"강동공영차고지","to":"삼성서울병원정문건너편","via":"","head":"","first":"","last":"","times":[],"note":"서울승합"},{"no":"강동01","type":"마을","dest":"길동신동아아파트 → 강변역.테크노마트","from":"길동신동아아파트","to":"강변역.테크노마트","via":"","head":"","first":"","last":"","times":[],"note":"신명운수"},{"no":"강동05","type":"마을","dest":"강동공영차고지 → 천호역(중)","from":"강동공영차고지","to":"천호역(중)","via":"","head":"","first":"","last":"","times":[],"note":"강동교통"},{"no":"1","type":"경기","dest":"둔촌동역3번출구 → 상산곡동.공영차고지","from":"둔촌동역3번출구","to":"상산곡동.공영차고지","via":"","head":"","first":"","last":"","times":[],"note":"대통운수"},{"no":"112-5","type":"경기","dest":"미사경정공원관람동 → 울산대학교의과대학","from":"미사경정공원관람동","to":"울산대학교의과대학","via":"","head":"","first":"","last":"","times":[],"note":"경기상운"},{"no":"119","type":"경기","dest":"오산리종점 → 복정동행정복지센터","from":"오산리종점","to":"복정동행정복지센터","via":"","head":"","first":"","last":"","times":[],"note":"KD 운송그룹"},{"no":"13","type":"경기","dest":"광주터미널 → 테크노마트앞.강변역","from":"광주터미널","to":"테크노마트앞.강변역","via":"","head":"","first":"","last":"","times":[],"note":"경기고속"},{"no":"13-2","type":"경기","dest":"퇴촌관음리 → 테크노마트앞.강변역","from":"퇴촌관음리","to":"테크노마트앞.강변역","via":"","head":"","first":"","last":"","times":[],"note":"대원고속"},{"no":"16","type":"경기","dest":"상산곡동.공영차고지 → 일원본동주민센터","from":"상산곡동.공영차고지","to":"일원본동주민센터","via":"","head":"","first":"","last":"","times":[],"note":"대원고속"},{"no":"23","type":"경기","dest":"내촌차고지 → 하남스타필드","from":"내촌차고지","to":"하남스타필드","via":"","head":"","first":"","last":"","times":[],"note":"경기버스"},{"no":"30","type":"경기","dest":"상산곡동.공영차고지 → 남한산성입구.양지파출소","from":"상산곡동.공영차고지","to":"남한산성입구.양지파출소","via":"","head":"","first":"","last":"","times":[],"note":"경기상운"},{"no":"30-3","type":"경기","dest":"상산곡동.공영차고지 → 잠실역7번출구","from":"상산곡동.공영차고지","to":"잠실역7번출구","via":"","head":"","first":"","last":"","times":[],"note":"경기상운"},{"no":"30-5","type":"경기","dest":"하남시버스환승공영차고지.검단산입구 → 잠실역8번출구","from":"하남시버스환승공영차고지.검단산입구","to":"잠실역8번출구","via":"","head":"","first":"","last":"","times":[],"note":"경기상운"},{"no":"3000","type":"경기","dest":"미사강변호반써밋 → 금토천교","from":"미사강변호반써밋","to":"금토천교","via":"","head":"","first":"","last":"","times":[],"note":"경기상운"},{"no":"31","type":"경기","dest":"감일스윗시티1단지.단독주택1단지 → 잠실광역환승센터","from":"감일스윗시티1단지.단독주택1단지","to":"잠실광역환승센터","via":"","head":"","first":"","last":"","times":[],"note":"경기상운"},{"no":"33","type":"경기","dest":"감일교차로 → 위례호반써밋.힐스테이트센트럴위례","from":"감일교차로","to":"위례호반써밋.힐스테이트센트럴위례","via":"","head":"","first":"","last":"","times":[],"note":"경기상운"},{"no":"35","type":"경기","dest":"감일교차로 → 잠실역8번출구","from":"감일교차로","to":"잠실역8번출구","via":"","head":"","first":"","last":"","times":[],"note":"경기상운"},{"no":"36","type":"경기","dest":"가락시장역5번출구 → 위례로제비앙.단독주택단지","from":"가락시장역5번출구","to":"위례로제비앙.단독주택단지","via":"","head":"","first":"","last":"","times":[],"note":"경기상운"},{"no":"38","type":"경기","dest":"하남시버스환승공영차고지.검단산입구 → 복정역환승센터1번승강장","from":"하남시버스환승공영차고지.검단산입구","to":"복정역환승센터1번승강장","via":"","head":"","first":"","last":"","times":[],"note":"경기상운"},{"no":"7","type":"경기","dest":"둔촌동역3번출구 → 감북동행정복지센터","from":"둔촌동역3번출구","to":"감북동행정복지센터","via":"","head":"","first":"","last":"","times":[],"note":"오륜운수"},{"no":"7007","type":"경기","dest":"광릉내종점 → 강남역.강남역사거리","from":"광릉내종점","to":"강남역.강남역사거리","via":"","head":"","first":"","last":"","times":[],"note":"경기버스"},{"no":"8","type":"경기","dest":"감일교차로 → 둔촌동역3번출구","from":"감일교차로","to":"둔촌동역3번출구","via":"","head":"","first":"","last":"","times":[],"note":"오륜운수"},{"no":"8002","type":"경기","dest":"대성리차고지 → 잠실광역환승센터","from":"대성리차고지","to":"잠실광역환승센터","via":"","head":"","first":"","last":"","times":[],"note":"대원운수"},{"no":"8012","type":"경기","dest":"광릉내종점 → 잠실광역환승센터","from":"광릉내종점","to":"잠실광역환승센터","via":"","head":"","first":"","last":"","times":[],"note":"경기버스"},{"no":"87","type":"경기","dest":"하남시버스환승공영차고지.검단산입구 → 고속철도수서역","from":"하남시버스환승공영차고지.검단산입구","to":"고속철도수서역","via":"","head":"","first":"","last":"","times":[],"note":"경기상운"},{"no":"89","type":"경기","dest":"미사강변호반써밋 → 오금역2번출구","from":"미사강변호반써밋","to":"오금역2번출구","via":"","head":"","first":"","last":"","times":[],"note":"경기상운"},{"no":"9202","type":"경기","dest":"상산곡동.공영차고지 → 학동역","from":"상산곡동.공영차고지","to":"학동역","via":"","head":"","first":"","last":"","times":[],"note":"경기상운"},{"no":"9302","type":"경기","dest":"하남시버스환승공영차고지.검단산입구 → 잠실광역환승센터","from":"하남시버스환승공영차고지.검단산입구","to":"잠실광역환승센터","via":"","head":"","first":"","last":"","times":[],"note":"경기상운"},{"no":"9302-1","type":"경기","dest":"하남시버스환승공영차고지.검단산입구 → 잠실광역환승센터","from":"하남시버스환승공영차고지.검단산입구","to":"잠실광역환승센터","via":"","head":"","first":"","last":"","times":[],"note":"경기상운"},{"no":"9303","type":"경기","dest":"하남시버스환승공영차고지.검단산입구 → 강남역.역삼세무서","from":"하남시버스환승공영차고지.검단산입구","to":"강남역.역삼세무서","via":"","head":"","first":"","last":"","times":[],"note":"경기상운"},{"no":"9303-1","type":"경기","dest":"하남시버스환승공영차고지.검단산입구 → 잠실역","from":"하남시버스환승공영차고지.검단산입구","to":"잠실역","via":"","head":"","first":"","last":"","times":[],"note":"경기상운"},{"no":"9304","type":"경기","dest":"하남시버스환승공영차고지.검단산입구 → 테크노마트앞.강변역","from":"하남시버스환승공영차고지.검단산입구","to":"테크노마트앞.강변역","via":"","head":"","first":"","last":"","times":[],"note":"경기상운"},{"no":"N13","type":"심야","dest":"상계주공7단지 → 송파공영차고지입구","from":"상계주공7단지","to":"송파공영차고지입구","via":"","head":"","first":"","last":"","times":[],"note":"흥안운수"}]};
-const B_NOTE_CITY = "OpenStreetMap 공개 버스 노선 자료(2026-12-13 조회)에 송파구를 지나는 것으로 등록된 시내·마을·광역·경기버스 42개 노선의 기점·종점과 정류소 순서입니다. 노선별 첫차·막차 시각과 실시간 도착은 서울시 버스정보(bus.seoul.go.kr)·카카오맵 버스에서 확인하세요. 공개자료에 기점·종점이 없어 표에서 뺀 노선: 140(간선), 301(간선), 302(간선), 320(간선), 333(간선), 340(간선), 350(간선), 362(간선), 401(간선), 440(간선), 471(간선), 강남05(마을), 9403(광역), 9407(광역), N37(심야).";
+const B_NOTE_CITY = "OpenStreetMap 공개 버스 노선 자료(2026-12-13 조회)에 송파구를 지나는 것으로 등록된 시내·마을·광역·경기버스 42개 노선의 기점·종점과 정류소 순서입니다. 서울 시내버스는 국토교통부 TAGO에 등록되지 않아 TAGO 실시간 도착정보는 제공되지 않습니다. 노선별 첫차·막차 시각과 실시간 도착은 서울시 버스정보(bus.seoul.go.kr)·카카오맵 버스에서 확인하세요. 공개자료에 기점·종점이 없어 표에서 뺀 노선: 140(간선), 301(간선), 302(간선), 320(간선), 333(간선), 340(간선), 350(간선), 362(간선), 401(간선), 440(간선), 471(간선), 강남05(마을), 9403(광역), 9407(광역), N37(심야).";
 const B_SRC_CITY = "OpenStreetMap 공개 노선·정류소 자료 · 서울시 버스정보(bus.seoul.go.kr) · 2026-12-13"
 let DATA;
 try {
@@ -2808,17 +2808,28 @@ function busCount(sub){
 }
 function renderBus(){ if (state.sub === 'inter') renderInter(); else renderCity(); }
 
+/* 서울 시내버스는 국토부 TAGO 정류장·도착정보가 제공되지 않는다(2026-12-21 확인).
+   정류장별 실시간 도착은 서울시 버스정보·카카오맵에서 확인하도록 안내한다. */
+const SEOUL_NO_TAGO = true;
+function seoulBusNote(){
+  return `<section class="xcard"><div class="xh2" role="heading" aria-level="2">🚌 실시간 도착정보는 서울시 버스정보에서</div>
+    <p class="nstop-guide" style="margin:0">서울 시내버스는 국토교통부 TAGO에 등록되지 않아 이 페이지에서 정류장별 실시간 도착을 보여주지 않습니다. 실시간 도착정보는 서울시 버스정보(bus.seoul.go.kr)나 카카오맵 버스에서 확인하세요.</p>
+    <div class="acts" style="margin-top:10px">
+      <a class="btn solid" href="https://bus.seoul.go.kr" target="_blank" rel="noopener">서울시 버스정보</a>
+      <a class="btn" href="https://map.kakao.com/?map_type=TYPE_MAP&mode=bus&urlLevel=10&q=${encodeURIComponent('송파구')}" target="_blank" rel="noopener">카카오맵 버스</a>
+    </div></section>`;
+}
 function renderCity(){
   const rows = BUS.city || [];
   el.count.innerHTML = `<span class="where">송파 버스</span> <b>${rows.length}</b>개 노선을 정리했습니다`;
   const cards = rows.map(cityRouteCard).join('');
-  el.list.innerHTML = nsShell()
+  el.list.innerHTML = seoulBusNote()
     + `<h2 class="grp" style="--tint:#e8f1f6;--c:#2f6b8f"><span class="gi">${svg('bus')}</span>송파 버스 ${rows.length}개 노선<span class="gn">정류장 순서</span><span class="rule"></span></h2>`
     + TERM_NOTE
     + `<p class="nstop-guide" style="margin:0 0 10px">${B_NOTE_CITY}</p>`
     + `<div class="grid">${cards}</div>`
     + `<p class="nstop-upd" style="margin-top:14px">출처 · ${B_SRC_CITY}</p>`;
-  nstopBind();
+  if (!SEOUL_NO_TAGO) nstopBind();
 }
 
 /* ── 잠실광역환승센터 출발 노선: 검색 · 시간대/종류 필터 · 카드 ───────────── */
@@ -3743,6 +3754,11 @@ function nsDistance(a, b, c, d){
 function nsItems(path, params){
   const q = new URLSearchParams();
   for (const k in params) if (params[k] != null) q.set(k, params[k]);
+  /* TAGO 도시별 API 는 cityCode 가 빠지면 0건이 돌아온다 — 빠졌으면 사이트 도시코드로 채운다 */
+  if (!q.has('cityCode')){
+    const cc = (typeof NS_CITY !== 'undefined' && NS_CITY) ? NS_CITY : ((typeof BM_CITY !== 'undefined' && BM_CITY) ? BM_CITY : '');
+    if (cc) q.set('cityCode', cc);
+  }
   /* 응답 없는 1개 노선이 전체를 붙잡지 않게 4.5초에 끊는다 */
   const ctrl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
   const ms = (path.indexOf('getSttnNoList') >= 0) ? 9000
@@ -3806,7 +3822,7 @@ function nsRouteStops(rid){
       if (o && o.v && Date.now() - o.t < 6 * 3600 * 1000) return Promise.resolve(o.v);
     }
   } catch(e){}
-  return nsItems('BusRouteInfoInqireService/getRouteAcctoThrghSttnList', { routeId:rid, numOfRows:400 })
+  return nsItems('BusRouteInfoInqireService/getRouteAcctoThrghSttnList', { cityCode:(NS_CITY || BM_CITY), routeId:rid, numOfRows:400 })
     .then(list => {
       const v = list.map(s => ({ nodeid:String(s.nodeid || ''), nodenm:String(s.nodenm || ''), nodeord:Number(s.nodeord) || 0 }));
       try { localStorage.setItem(key, JSON.stringify({ t:Date.now(), v:v })); } catch(e){}
