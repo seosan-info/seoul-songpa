@@ -2,7 +2,7 @@
 
 ## 배포·정비 (2026-12-21)
 
-- GitHub `seosan-info/seoul-songpa` 공개 저장소 개통 · GitHub Pages(`main /`) 활성화 · `https://seosan-info.github.io/seoul-songpa/`
+- GitHub `seosan-info/seoul-songpa` 공개 저장소 개통 · GitHub Pages(`main /`) 활성화 · `https://today-local.com/seoul-songpa/`
 - `index.html` 인라인 DATA 를 `data/*.json` 으로 외부화(2MB 이하 경량화), `tools/gen_guide.py` 가 `data/*.json` 을 읽도록 패치
 - 지도: Leaflet/OSM 제거 → NAVER Maps API v3(`ncpKeyId=rsoqu5pd31`), `naverBusUrl` 모바일(`m.map.naver.com/bus/search`)·PC 분기
 - 9번째 탭 `🎁 무료퀴즈`(free-quiz 링크)로 통일, 2026-12-21 기준 만료 할인·종료 축제 정리·신규 할인 반영
